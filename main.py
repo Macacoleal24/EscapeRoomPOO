@@ -2,6 +2,7 @@ from habitacion import Habitacion
 import jugador
 from objeto import Objeto
 from jugador import Jugador
+from juego import Juego
 
 print("=== ESCAPE ROOM ===")
 print("Despiertas en una casa desconocida. La puerta principal está cerrada.")
@@ -18,7 +19,5 @@ sotano.conectar("arriba", cocina)
 sala.agregar_objeto(Objeto("una nota arrugada", "Dice: 'La hora del reloj abre algo'."))
 cocina.agregar_objeto(Objeto("una llave oxidada", "Pequeña, con el número 3 grabado."))
 
-jugador = Jugador("Maximo", sala)
-jugador.tomar(1)
-jugador.moverse("norte")
-jugador.inventario.listar()
+jugador = Jugador("Jose", sala)
+Juego(jugador).iniciar()
