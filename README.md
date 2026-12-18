@@ -5,3 +5,5 @@ Juego de escape en consola hecho en python para la clase de Programación Orient
 ## Cómo ejecutarlo
 
 Ejectura el archivo main.py en terminal
+
+Autor: Lael Morales Ponce
